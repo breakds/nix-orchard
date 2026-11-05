@@ -1,6 +1,8 @@
 { pkgs, config, ... }:
 
 {
+  home.sessionPath = [ "$HOME/.local/bin" ];
+
   home.file = {
     ".inputrc".text = '';
       "\e[A": history-search-backward
