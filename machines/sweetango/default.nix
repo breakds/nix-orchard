@@ -33,6 +33,7 @@
       "iina"
       "visual-studio-code"
       "karabiner-elements"
+      "orcaslicer"
     ];
   };
 
