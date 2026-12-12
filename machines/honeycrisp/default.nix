@@ -3,6 +3,8 @@
 # honeycrisp: Break's Mac Mini M4, freshly reset.
 
 {
+  imports = [ ./ssh.nix ];
+
   nixpkgs.hostPlatform = "aarch64-darwin";
 
   networking.hostName = "honeycrisp";
